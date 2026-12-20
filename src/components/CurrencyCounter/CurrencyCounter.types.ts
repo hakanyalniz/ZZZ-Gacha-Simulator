@@ -1,4 +1,4 @@
-type CurrencyType = "polychrome" | "monochrome" | "encryptedMasterTape";
+type CurrencyType = "monochrome" | "polychrome" | "encryptedMasterTape";
 
 type CurrencyAction = "add" | "subtract";
 
