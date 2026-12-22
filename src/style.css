@@ -73,6 +73,37 @@ body {
   left: 89%;
 }
 
+/* For pull button */
+#single-pull {
+  position: absolute;
+  inset: 0;
+  top: 97%;
+  left: 60.5%;
+
+  width: 23.2%;
+  height: 5%;
+  border-radius: 20px;
+
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+#ten-pull {
+  position: absolute;
+  inset: 0;
+  top: 97%;
+  left: 84.8%;
+
+  width: 23.2%;
+  height: 5%;
+  border-radius: 20px;
+
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
 /*  Frame overlay: fills the locked box exactly.
    Because the box has the frame's own ratio, fill == no stretch. */
 .gacha-frame {

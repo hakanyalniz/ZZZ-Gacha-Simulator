@@ -3,18 +3,21 @@ import { VideoOverlay } from "../components/VideoOverlay/VideoOverlay";
 export function gachaAnimationInitialize() {
   const container = document.querySelector("#video-overlay");
   const video = container?.querySelector("video");
-  const button = document.querySelector("#play-video");
+  const singlePullButton = document.querySelector("#single-pull");
+  const tenPullButton = document.querySelector("#ten-pull");
 
   if (
     container instanceof HTMLElement &&
     video instanceof HTMLVideoElement &&
-    button instanceof HTMLButtonElement
+    singlePullButton instanceof HTMLButtonElement &&
+    tenPullButton instanceof HTMLButtonElement
   ) {
     const videoOverlay = VideoOverlay({
       container,
       video,
     });
 
-    button.addEventListener("click", videoOverlay.open);
+    singlePullButton.addEventListener("click", videoOverlay.open);
+    tenPullButton.addEventListener("click", videoOverlay.open);
   }
 }
