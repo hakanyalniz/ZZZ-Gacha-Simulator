@@ -1,4 +1,4 @@
-import { CurrencyCounterProps } from "./CurrencyCounter.types";
+import type { CurrencyCounterProps } from "./CurrencyCounter.types";
 
 /**
  * Accepts an integer currencyCount, along with a currency type, an action and an action amount.

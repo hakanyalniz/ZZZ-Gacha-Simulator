@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <title>ZZZ Gacha Simulator</title>
-    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <main class="main-container">
       <div class="big-container no-drag-select">
+        <button id="play-video">Play video</button>
+
         <div class="character-banner-container">
           <img
             class="character-banner"
-            src="assets/banner-remielle.webp"
+            src="/banner-remielle.webp"
             alt="Banner Image"
             draggable="false"
           />
@@ -22,11 +23,10 @@
         <div class="gacha-frame-container">
           <img
             class="gacha-frame"
-            src="assets/frame.webp"
+            src="/frame.webp"
             alt="Gacha UI"
             aria-hidden="true"
             draggable="false"
-            =""
           />
           <span class="overlay" id="currency-monochrome-count">1600</span>
           <span class="overlay" id="currency-polychrome-count">1600</span>
@@ -34,11 +34,20 @@
             >100</span
           >
         </div>
+        <div id="video-overlay" hidden>
+          <video id="gacha-animation" playsinline>
+            <source
+              src="/assets/Gacha Animations/RemielleGachaAnimation.mp4"
+              type="video/mp4"
+              preload="auto"
+            />
+          </video>
+        </div>
       </div>
     </main>
 
     <footer class="site-footer"></footer>
 
-    <script src="scripts/script.ts"></script>
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
