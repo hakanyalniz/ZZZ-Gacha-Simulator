@@ -24,4 +24,5 @@ dist-ssr
 *.sw?
 
 /assets/Gacha Animations
+/public/Gacha Animations
 .acl-reports
